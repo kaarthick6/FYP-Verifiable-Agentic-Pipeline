@@ -1,0 +1,1 @@
+"""Verifiable multi-step agent trajectory audit package."""

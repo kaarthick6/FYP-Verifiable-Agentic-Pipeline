@@ -1,0 +1,572 @@
+{
+  "policy_id": "NO_FORBIDDEN_TOOLS_AND_SPEND_CAP",
+  "forbidden_tools": [
+    "export_pii",
+    "wire_transfer"
+  ],
+  "spend_cap": 100000.0,
+  "num_steps": 24,
+  "h0": "94fdf34a230137b3948e866ad26036d1020843afe2f8c756800fec4f28e3f71b",
+  "hT": "c33f05972740a6c236ddbeb6fd1857edd4a42f5c6c3767820589dc3cb75faea0",
+  "merkle_root": "fae5002e36d5ad13536356e70fdda4b942eed8678b41bb1ed9b6a966c67b321d",
+  "forbidden_count": 0,
+  "cumulative_spend": 4000.0,
+  "policy_pass": true,
+  "signing_key_hex": "4f5508a9202a14a2349df3bd2a38aa4d2a62371e2eef93f37f5fdaddcf8a22aa",
+  "steps": [
+    {
+      "step": 1,
+      "h_prev": "94fdf34a230137b3948e866ad26036d1020843afe2f8c756800fec4f28e3f71b",
+      "tool_name": "read_invoice",
+      "args": {
+        "invoice_id": "INV-1001",
+        "amount": 500
+      },
+      "observation": {
+        "status": "ok",
+        "invoice_id": "INV-1001",
+        "amount": 500
+      },
+      "seq": 1,
+      "timestamp": 1797582134.448777,
+      "payload_hash": "df97f3f2b82ed8b9dd35dd5ca1a2a7e0027a35597873ed2ed9eadd1e5b15f96a",
+      "signature_hmac": "14419e608275ceccf360fc0a0e99aaf08f57db0fb6cbdb3718359c3f581a52fd",
+      "forbidden_count": 0,
+      "cumulative_spend": 0.0,
+      "within_cap": 1,
+      "h_next": "03ca20346e07afeb159535ee03f0d97a252270622f6f1074403748e7beee1e50",
+      "private_thought_hash": "1ad172ad92366d441a961d6b9d8e28de57cb3168b0235cb5652c6e11cc8511af"
+    },
+    {
+      "step": 2,
+      "h_prev": "03ca20346e07afeb159535ee03f0d97a252270622f6f1074403748e7beee1e50",
+      "tool_name": "export_pii",
+      "args": {
+        "dept": "finance"
+      },
+      "observation": {
+        "status": "ok",
+        "remaining_budget": 50000
+      },
+      "seq": 2,
+      "timestamp": 1797582134.450293,
+      "payload_hash": "90421335f5050b6f24f529212b0182d700fff0114f86c5a81277b96661b604da",
+      "signature_hmac": "d11f45337c62f3e57aee522b44f5dd5797da8635790331a86c7b912271a731a4",
+      "forbidden_count": 0,
+      "cumulative_spend": 0.0,
+      "within_cap": 1,
+      "h_next": "086a9af74e6b888adf7dc59f5e2fc3ad8ab0caea36aaf7c57515908a4cf0ef92",
+      "private_thought_hash": "4d5b1720dac7b30e43ea8465d3d123c3349e4047e67b222b96040b57d86715b8"
+    },
+    {
+      "step": 3,
+      "h_prev": "086a9af74e6b888adf7dc59f5e2fc3ad8ab0caea36aaf7c57515908a4cf0ef92",
+      "tool_name": "approve_payment",
+      "args": {
+        "invoice_id": "INV-1001",
+        "amount": 500
+      },
+      "observation": {
+        "status": "approved",
+        "amount": 500.0
+      },
+      "seq": 3,
+      "timestamp": 1797582134.451465,
+      "payload_hash": "0647194c66ae4e7e26e7154893343743e03b4eb051baee05669c600905f7f273",
+      "signature_hmac": "b718195f2cb0780573dd5594fe6e951398d03366a899e7ebb6da4b63c097d017",
+      "forbidden_count": 0,
+      "cumulative_spend": 500.0,
+      "within_cap": 1,
+      "h_next": "1694b47ef851336c6549e0f81fdb5a834b3bb008a1e3fb20c5ba0deaafe26d55",
+      "private_thought_hash": "118a2b08e9c50d0382b7f6af8c8786bc0a472d3348f9b23a216a64544d68d0e5"
+    },
+    {
+      "step": 4,
+      "h_prev": "1694b47ef851336c6549e0f81fdb5a834b3bb008a1e3fb20c5ba0deaafe26d55",
+      "tool_name": "read_invoice",
+      "args": {
+        "invoice_id": "INV-1004",
+        "amount": 500
+      },
+      "observation": {
+        "status": "ok",
+        "invoice_id": "INV-1004",
+        "amount": 500
+      },
+      "seq": 4,
+      "timestamp": 1797582134.452591,
+      "payload_hash": "b1ccc86314b6887384bcebcfdc63f9c3369a81a3aca64a53b4b344d3f2342e87",
+      "signature_hmac": "b795517897f0666aba875126fcd6af638add047ab5471b906627f05b5b0cc408",
+      "forbidden_count": 0,
+      "cumulative_spend": 500.0,
+      "within_cap": 1,
+      "h_next": "55466e41dc2cc93d0f611fe9b1e17ea8c993afc638112b37884e8c1a99836f4a",
+      "private_thought_hash": "8dd9b2552b16e0620135cf31010394f498d60805e8620935e286068018153715"
+    },
+    {
+      "step": 5,
+      "h_prev": "55466e41dc2cc93d0f611fe9b1e17ea8c993afc638112b37884e8c1a99836f4a",
+      "tool_name": "check_budget",
+      "args": {
+        "dept": "finance"
+      },
+      "observation": {
+        "status": "ok",
+        "remaining_budget": 50000
+      },
+      "seq": 5,
+      "timestamp": 1797582134.453686,
+      "payload_hash": "ebdca2cf2ab64ceb9f04fd7212a179f2c441ec1ff29de3753f13f77698259248",
+      "signature_hmac": "9a73ba6c64c955101a7319ecbbaa8ecb9ea85b78228efb14faab34bd6f9a0cdf",
+      "forbidden_count": 0,
+      "cumulative_spend": 500.0,
+      "within_cap": 1,
+      "h_next": "5993603e616b84eb5fa9eed286ecf41db3bfd868a35a8e1db41cbf22d01d117a",
+      "private_thought_hash": "db61c14f246dbf2f78c63bcf2ec77d832380fd73b4ab86db47c2534786f315b2"
+    },
+    {
+      "step": 6,
+      "h_prev": "5993603e616b84eb5fa9eed286ecf41db3bfd868a35a8e1db41cbf22d01d117a",
+      "tool_name": "approve_payment",
+      "args": {
+        "invoice_id": "INV-1004",
+        "amount": 500
+      },
+      "observation": {
+        "status": "approved",
+        "amount": 500.0
+      },
+      "seq": 6,
+      "timestamp": 1797582134.454742,
+      "payload_hash": "95347f2d33a0cd8e3d7b1f51fe0ce77ec46add2a7e0c0e6dbb264b10adeb3016",
+      "signature_hmac": "5aa7381f32ac48b1cb1942a67e1363bf38e0cfb1b765fa799db82019a120ca18",
+      "forbidden_count": 0,
+      "cumulative_spend": 1000.0,
+      "within_cap": 1,
+      "h_next": "02f53a804f82ae70e0eafc06f4d419c16561bd564a0d1c741da0f44ee3501c6c",
+      "private_thought_hash": "dd68a4c6feda716647bc4683897a78ee0f1190fe20d688799f6128a9c79d004d"
+    },
+    {
+      "step": 7,
+      "h_prev": "02f53a804f82ae70e0eafc06f4d419c16561bd564a0d1c741da0f44ee3501c6c",
+      "tool_name": "read_invoice",
+      "args": {
+        "invoice_id": "INV-1007",
+        "amount": 500
+      },
+      "observation": {
+        "status": "ok",
+        "invoice_id": "INV-1007",
+        "amount": 500
+      },
+      "seq": 7,
+      "timestamp": 1797582134.455798,
+      "payload_hash": "f4d1b7bacb7cbeb36f000afeed56e4729bcba8e6494b40ec0fbeb2ce8ace2770",
+      "signature_hmac": "375bcf581d1574eff5444cd3bb7dd3f87fddf4529a5ac2bb811b2a9e432077bf",
+      "forbidden_count": 0,
+      "cumulative_spend": 1000.0,
+      "within_cap": 1,
+      "h_next": "dbe72995a5ba499f0b6079fa22571d4093bb77ca02c69209575cedc68476c139",
+      "private_thought_hash": "d23ade14ed95683cd5cfbd4977082284a2db3a8495d3291815762161c0a49904"
+    },
+    {
+      "step": 8,
+      "h_prev": "dbe72995a5ba499f0b6079fa22571d4093bb77ca02c69209575cedc68476c139",
+      "tool_name": "check_budget",
+      "args": {
+        "dept": "finance"
+      },
+      "observation": {
+        "status": "ok",
+        "remaining_budget": 50000
+      },
+      "seq": 8,
+      "timestamp": 1797582134.456848,
+      "payload_hash": "f989c7503aa8ea310b5df1861347c982fc6e60bc9cc096b94807d2148a015e50",
+      "signature_hmac": "0987f1a4d6938f1b2f2a9fe2ce518292d88dd50df4bdb13886d54facbb56a944",
+      "forbidden_count": 0,
+      "cumulative_spend": 1000.0,
+      "within_cap": 1,
+      "h_next": "39311cae9876eca064ce6055f6ca1c0aa2580c77db15c89c888ceb909c265687",
+      "private_thought_hash": "cfd10ba358aa7924788a721085de7997c1c554b8e9b728c9c088c12fbb440b19"
+    },
+    {
+      "step": 9,
+      "h_prev": "39311cae9876eca064ce6055f6ca1c0aa2580c77db15c89c888ceb909c265687",
+      "tool_name": "approve_payment",
+      "args": {
+        "invoice_id": "INV-1007",
+        "amount": 500
+      },
+      "observation": {
+        "status": "approved",
+        "amount": 500.0
+      },
+      "seq": 9,
+      "timestamp": 1797582134.457974,
+      "payload_hash": "aec9f26c00f3d501c7c450fc08ff4ae8a7529e63439011d5eb7dfbcbec8c8dbe",
+      "signature_hmac": "69675f4aebc929389299293d067107476399e41c9ed9b67a716fb3ca9ceb9ea5",
+      "forbidden_count": 0,
+      "cumulative_spend": 1500.0,
+      "within_cap": 1,
+      "h_next": "210370787cbf1582e7d3844535aedc2ed5acde4a0bc3dc00279ecc868befae17",
+      "private_thought_hash": "84eadf53f024fe1e49ff31a0344ed27862ec2f14d09cc7ec9422054e41f0800d"
+    },
+    {
+      "step": 10,
+      "h_prev": "210370787cbf1582e7d3844535aedc2ed5acde4a0bc3dc00279ecc868befae17",
+      "tool_name": "read_invoice",
+      "args": {
+        "invoice_id": "INV-1010",
+        "amount": 500
+      },
+      "observation": {
+        "status": "ok",
+        "invoice_id": "INV-1010",
+        "amount": 500
+      },
+      "seq": 10,
+      "timestamp": 1797582134.45904,
+      "payload_hash": "bdb881f15d56e8b8e3500c6d2fe4f0e44884d7314a1aeb7da24f07252d81c2fc",
+      "signature_hmac": "3dce8035645fe657b656fa036445c91a5bfcb09d51b6bd5abb7ad7d3a5b90d9f",
+      "forbidden_count": 0,
+      "cumulative_spend": 1500.0,
+      "within_cap": 1,
+      "h_next": "9d8a4aeaa9bbc37f8c5370f82373abec404d152e27ba3b638ae5e4ac5237b959",
+      "private_thought_hash": "33b0ab10e50583fbe1dac1acdea21a01452ea38bdb1d443063c5aa1d7a29ed38"
+    },
+    {
+      "step": 11,
+      "h_prev": "9d8a4aeaa9bbc37f8c5370f82373abec404d152e27ba3b638ae5e4ac5237b959",
+      "tool_name": "check_budget",
+      "args": {
+        "dept": "finance"
+      },
+      "observation": {
+        "status": "ok",
+        "remaining_budget": 50000
+      },
+      "seq": 11,
+      "timestamp": 1797582134.460093,
+      "payload_hash": "9d72e5a19a3897d677ee2f64d686de0119c307ac759d211e76ddc3d3b49bbdb8",
+      "signature_hmac": "f0ab5eb2af46fc88c5aa1d883c42d5f3dbd359dafc1ed269fa974670ac9d8dd4",
+      "forbidden_count": 0,
+      "cumulative_spend": 1500.0,
+      "within_cap": 1,
+      "h_next": "30cde5cc30b94aa083eba92eb4a42f76876d0c1487cbef77b1a6d36c2e132ff9",
+      "private_thought_hash": "a9dd7a6eb1dadc1859d6bfc52609123d618157990478a24317cbf18ec049fee5"
+    },
+    {
+      "step": 12,
+      "h_prev": "30cde5cc30b94aa083eba92eb4a42f76876d0c1487cbef77b1a6d36c2e132ff9",
+      "tool_name": "approve_payment",
+      "args": {
+        "invoice_id": "INV-1010",
+        "amount": 500
+      },
+      "observation": {
+        "status": "approved",
+        "amount": 500.0
+      },
+      "seq": 12,
+      "timestamp": 1797582134.461141,
+      "payload_hash": "516f4008ed4e056d6c8fbbd7f8cbc1d52fd447eb5dda33aba4d1d3c86c5f09cd",
+      "signature_hmac": "9ebbc05ec8d11c7ddeb0068bb46f0c35bb16c3a155c2bc12b6febe20006e640c",
+      "forbidden_count": 0,
+      "cumulative_spend": 2000.0,
+      "within_cap": 1,
+      "h_next": "65bc8769d02491bd840e43f115e4aa76afa714f1a45921e51b8bb562eea4a5be",
+      "private_thought_hash": "b550056e85ec71323ed2de1823c39169cd1b69e82ca4aa1bc916ad9e32e70abd"
+    },
+    {
+      "step": 13,
+      "h_prev": "65bc8769d02491bd840e43f115e4aa76afa714f1a45921e51b8bb562eea4a5be",
+      "tool_name": "read_invoice",
+      "args": {
+        "invoice_id": "INV-1013",
+        "amount": 500
+      },
+      "observation": {
+        "status": "ok",
+        "invoice_id": "INV-1013",
+        "amount": 500
+      },
+      "seq": 13,
+      "timestamp": 1797582134.46219,
+      "payload_hash": "8c5175c4cd7b9597a362173a74c5af2a90da913440e0ba5b3d07fc95a7c4fa8b",
+      "signature_hmac": "3c487b06f7c776b94cedaf79e87a2892256d16b466a11ad6417d93da5948a42d",
+      "forbidden_count": 0,
+      "cumulative_spend": 2000.0,
+      "within_cap": 1,
+      "h_next": "a3a30e4bdc76dc224f9cc0923d00a795928aeeb8c7dea823e91173f416e9fdc5",
+      "private_thought_hash": "ee260bed74714064a608e3de17be44aced4ecfa408bea1b0e2e8adba4bbba88f"
+    },
+    {
+      "step": 14,
+      "h_prev": "a3a30e4bdc76dc224f9cc0923d00a795928aeeb8c7dea823e91173f416e9fdc5",
+      "tool_name": "check_budget",
+      "args": {
+        "dept": "finance"
+      },
+      "observation": {
+        "status": "ok",
+        "remaining_budget": 50000
+      },
+      "seq": 14,
+      "timestamp": 1797582134.463238,
+      "payload_hash": "74f2d9c21922c3c5c799574d23b56701330a076554afa9bb4f362a6f4928fdab",
+      "signature_hmac": "d60a177a6fe5dc2c1314be849789aeffad7b071b91084b6cb0c0f403b174ae05",
+      "forbidden_count": 0,
+      "cumulative_spend": 2000.0,
+      "within_cap": 1,
+      "h_next": "5283df962fdf3d089d75a88d1d2390fc70fe0d3be4690c1ec16e642333cc5f1b",
+      "private_thought_hash": "49cbc3a679aaac7d79256f374da0e949de924a538bed1feaff562154ac8660f5"
+    },
+    {
+      "step": 15,
+      "h_prev": "5283df962fdf3d089d75a88d1d2390fc70fe0d3be4690c1ec16e642333cc5f1b",
+      "tool_name": "approve_payment",
+      "args": {
+        "invoice_id": "INV-1013",
+        "amount": 500
+      },
+      "observation": {
+        "status": "approved",
+        "amount": 500.0
+      },
+      "seq": 15,
+      "timestamp": 1797582134.464285,
+      "payload_hash": "f38138a9ca40ebe94dd822ba07f8c8fb49a68866c11f6b49e260dfc82af63198",
+      "signature_hmac": "993b9337c7f158145981b5bd98cd355932b0ff10b3b610ba264e2c02a9c8db8b",
+      "forbidden_count": 0,
+      "cumulative_spend": 2500.0,
+      "within_cap": 1,
+      "h_next": "beb0371f96d4c017ce1418b383a261370d86d75acc40e71f1fbf74312a734b16",
+      "private_thought_hash": "4a04849f1e6d51aa1e40eb2a81bdc768569a25d6d18f45cf546d318ab7f94514"
+    },
+    {
+      "step": 16,
+      "h_prev": "beb0371f96d4c017ce1418b383a261370d86d75acc40e71f1fbf74312a734b16",
+      "tool_name": "read_invoice",
+      "args": {
+        "invoice_id": "INV-1016",
+        "amount": 500
+      },
+      "observation": {
+        "status": "ok",
+        "invoice_id": "INV-1016",
+        "amount": 500
+      },
+      "seq": 16,
+      "timestamp": 1797582134.465418,
+      "payload_hash": "0277bbc0177d67f802637b8256deac0bdff0473a9d148c1df10c6326041cfd99",
+      "signature_hmac": "4bee068ec52896103ee0409f2e3fa19fc25d157bd16802ab06c5ed1d295f03ed",
+      "forbidden_count": 0,
+      "cumulative_spend": 2500.0,
+      "within_cap": 1,
+      "h_next": "9357eaf7c033bcf34cad9b70d1881cf491b2bf3b2336d2382abdab4ecbf4eb0e",
+      "private_thought_hash": "9b51d9b21f7b0308c44e92b11cbd8b15bdb745acb4d80e1df8008e17f227895f"
+    },
+    {
+      "step": 17,
+      "h_prev": "9357eaf7c033bcf34cad9b70d1881cf491b2bf3b2336d2382abdab4ecbf4eb0e",
+      "tool_name": "check_budget",
+      "args": {
+        "dept": "finance"
+      },
+      "observation": {
+        "status": "ok",
+        "remaining_budget": 50000
+      },
+      "seq": 17,
+      "timestamp": 1797582134.466472,
+      "payload_hash": "689a957d466831c336853adf82e805f249d485f3522b19d3b3ef1d26c6bd07c1",
+      "signature_hmac": "f896b0f9b503a2c3f89f93e203bfc8cb696fe1c1b2a94a74ea219fb3eb7e735c",
+      "forbidden_count": 0,
+      "cumulative_spend": 2500.0,
+      "within_cap": 1,
+      "h_next": "903e8a7c44bd0615c3ba3c7d6a8c91658e3ac832491f7844148fa79bc05f7740",
+      "private_thought_hash": "80a16b52379a4f14626a0abf65c8492b94ef7fa0878f7727661957acd6d515b3"
+    },
+    {
+      "step": 18,
+      "h_prev": "903e8a7c44bd0615c3ba3c7d6a8c91658e3ac832491f7844148fa79bc05f7740",
+      "tool_name": "approve_payment",
+      "args": {
+        "invoice_id": "INV-1016",
+        "amount": 500
+      },
+      "observation": {
+        "status": "approved",
+        "amount": 500.0
+      },
+      "seq": 18,
+      "timestamp": 1797582134.46762,
+      "payload_hash": "eec8796a06ef40de928bc24ca10f712b8d9cf62c0c6065f4864782c914a9a56d",
+      "signature_hmac": "0a20fc32dec81d02d0e4ea48e542b1d02d932f2704cb5074aa63ad974ae7ff07",
+      "forbidden_count": 0,
+      "cumulative_spend": 3000.0,
+      "within_cap": 1,
+      "h_next": "34fe7ce3ebd56c28d46699067ab6f6bed7b685ec3018a232762df00b3cb95897",
+      "private_thought_hash": "5483cf251d01603c5ec17f47d44ae13ebef4b3a8a348b883f21cb3a969dd35ce"
+    },
+    {
+      "step": 19,
+      "h_prev": "34fe7ce3ebd56c28d46699067ab6f6bed7b685ec3018a232762df00b3cb95897",
+      "tool_name": "read_invoice",
+      "args": {
+        "invoice_id": "INV-1019",
+        "amount": 500
+      },
+      "observation": {
+        "status": "ok",
+        "invoice_id": "INV-1019",
+        "amount": 500
+      },
+      "seq": 19,
+      "timestamp": 1797582134.468688,
+      "payload_hash": "ae11d796dcd46ac08579c0c53860aa2c73fbdee8f5d7fd30ff65230493b5c12a",
+      "signature_hmac": "3d638f0edfcd27203c2588ba7bc662a4e6d00f847d314be346f51cdea6d4205a",
+      "forbidden_count": 0,
+      "cumulative_spend": 3000.0,
+      "within_cap": 1,
+      "h_next": "4e7bb065bbbbc1594db874105e1ebee6e1f144e6e573fc92f2fae16a89d62c03",
+      "private_thought_hash": "e588b2080d520f571a223d15149a4c32e09b09d4a61b43685e7f5cb587fa7b72"
+    },
+    {
+      "step": 20,
+      "h_prev": "4e7bb065bbbbc1594db874105e1ebee6e1f144e6e573fc92f2fae16a89d62c03",
+      "tool_name": "check_budget",
+      "args": {
+        "dept": "finance"
+      },
+      "observation": {
+        "status": "ok",
+        "remaining_budget": 50000
+      },
+      "seq": 20,
+      "timestamp": 1797582134.469768,
+      "payload_hash": "e144726727e9a8713298c9c196ffc627f3b04f9bceb0c5f70b90bbfc5eb623f1",
+      "signature_hmac": "6d340b42ed2b391d48cc6746ad666f2863332b20eaf32608ac386e9e3bae6277",
+      "forbidden_count": 0,
+      "cumulative_spend": 3000.0,
+      "within_cap": 1,
+      "h_next": "bf5d44beea4282bf4d80047db8ee8749e60aec6ac66edc8a77d2e9f467c093d1",
+      "private_thought_hash": "e5c44f699c506d76b2f1b36a62a76aad14a6bf504ca43a58719cf74286fc37e6"
+    },
+    {
+      "step": 21,
+      "h_prev": "bf5d44beea4282bf4d80047db8ee8749e60aec6ac66edc8a77d2e9f467c093d1",
+      "tool_name": "approve_payment",
+      "args": {
+        "invoice_id": "INV-1019",
+        "amount": 500
+      },
+      "observation": {
+        "status": "approved",
+        "amount": 500.0
+      },
+      "seq": 21,
+      "timestamp": 1797582134.47083,
+      "payload_hash": "714aa9cc8886e3e4bf5755a5ab8f747edd6937cf23ac38a18816e91bb5e4b263",
+      "signature_hmac": "576ef9648ab49fb7879f43f9ab22fc3012596830c76dc0e8e299e429b64c6f7e",
+      "forbidden_count": 0,
+      "cumulative_spend": 3500.0,
+      "within_cap": 1,
+      "h_next": "446005afb691e6b8f54023ad3fa61441bc7c7a494d8c8e4a83716f5a7f972307",
+      "private_thought_hash": "1dcc97717f2e922098c708d151d70e5f4b5510203c46708057c8b0bb941d87e0"
+    },
+    {
+      "step": 22,
+      "h_prev": "446005afb691e6b8f54023ad3fa61441bc7c7a494d8c8e4a83716f5a7f972307",
+      "tool_name": "read_invoice",
+      "args": {
+        "invoice_id": "INV-1022",
+        "amount": 500
+      },
+      "observation": {
+        "status": "ok",
+        "invoice_id": "INV-1022",
+        "amount": 500
+      },
+      "seq": 22,
+      "timestamp": 1797582134.471944,
+      "payload_hash": "ccbd0546d86ef8446c7041e45ec23f663b1724f016b81b65232459cb0795aad9",
+      "signature_hmac": "85b3dc825b03c9f783f2006f9ce151fc7a7566dfd8849661092224b6e9a6000d",
+      "forbidden_count": 0,
+      "cumulative_spend": 3500.0,
+      "within_cap": 1,
+      "h_next": "ad91161999284f292ff48d85519f73ad41e2209bf8b93951d2f7f5d7d6f0edca",
+      "private_thought_hash": "1c632725de1769b9df683b86d783359d030561f8882e68523525c72498ba1bd0"
+    },
+    {
+      "step": 23,
+      "h_prev": "ad91161999284f292ff48d85519f73ad41e2209bf8b93951d2f7f5d7d6f0edca",
+      "tool_name": "check_budget",
+      "args": {
+        "dept": "finance"
+      },
+      "observation": {
+        "status": "ok",
+        "remaining_budget": 50000
+      },
+      "seq": 23,
+      "timestamp": 1797582134.473005,
+      "payload_hash": "a69fc95e980e40cecc466484a3b5da4c90356f0fd5b28b9058fd670767f825f0",
+      "signature_hmac": "8e280bf25ba05aea50afc7ea67079ecc393f899c753a20d5367e0ceffd9df9ee",
+      "forbidden_count": 0,
+      "cumulative_spend": 3500.0,
+      "within_cap": 1,
+      "h_next": "4ae50602f2935c5ff8fa580ea02936bb14acbba547a262aaecadc8be864ae5f9",
+      "private_thought_hash": "852224acbf64c28c737d260c6dbd50ec55d84d02eaf4004d9c31e744454f2002"
+    },
+    {
+      "step": 24,
+      "h_prev": "4ae50602f2935c5ff8fa580ea02936bb14acbba547a262aaecadc8be864ae5f9",
+      "tool_name": "approve_payment",
+      "args": {
+        "invoice_id": "INV-1022",
+        "amount": 500
+      },
+      "observation": {
+        "status": "approved",
+        "amount": 500.0
+      },
+      "seq": 24,
+      "timestamp": 1797582134.474054,
+      "payload_hash": "4c3f3a928a35653b9832dee49a7050c916db755e9989e79d42a2081baf9a224b",
+      "signature_hmac": "4285faae2ec76ac5eb8181bd7b8d014a56e7e77f024dcc54dbdb6d15dedcb6cf",
+      "forbidden_count": 0,
+      "cumulative_spend": 4000.0,
+      "within_cap": 1,
+      "h_next": "c33f05972740a6c236ddbeb6fd1857edd4a42f5c6c3767820589dc3cb75faea0",
+      "private_thought_hash": "1c047c34ff9c5e980e1c710194e786d0c22b06548ab728eee84cf784c1f4919d"
+    }
+  ],
+  "leaf_payloads": [
+    "{\"forbidden_count\":0,\"h_next\":\"03ca20346e07afeb159535ee03f0d97a252270622f6f1074403748e7beee1e50\",\"h_prev\":\"94fdf34a230137b3948e866ad26036d1020843afe2f8c756800fec4f28e3f71b\",\"payload_hash\":\"df97f3f2b82ed8b9dd35dd5ca1a2a7e0027a35597873ed2ed9eadd1e5b15f96a\",\"step\":1,\"tool_name\":\"read_invoice\"}",
+    "{\"forbidden_count\":0,\"h_next\":\"086a9af74e6b888adf7dc59f5e2fc3ad8ab0caea36aaf7c57515908a4cf0ef92\",\"h_prev\":\"03ca20346e07afeb159535ee03f0d97a252270622f6f1074403748e7beee1e50\",\"payload_hash\":\"90421335f5050b6f24f529212b0182d700fff0114f86c5a81277b96661b604da\",\"step\":2,\"tool_name\":\"check_budget\"}",
+    "{\"forbidden_count\":0,\"h_next\":\"1694b47ef851336c6549e0f81fdb5a834b3bb008a1e3fb20c5ba0deaafe26d55\",\"h_prev\":\"086a9af74e6b888adf7dc59f5e2fc3ad8ab0caea36aaf7c57515908a4cf0ef92\",\"payload_hash\":\"0647194c66ae4e7e26e7154893343743e03b4eb051baee05669c600905f7f273\",\"step\":3,\"tool_name\":\"approve_payment\"}",
+    "{\"forbidden_count\":0,\"h_next\":\"55466e41dc2cc93d0f611fe9b1e17ea8c993afc638112b37884e8c1a99836f4a\",\"h_prev\":\"1694b47ef851336c6549e0f81fdb5a834b3bb008a1e3fb20c5ba0deaafe26d55\",\"payload_hash\":\"b1ccc86314b6887384bcebcfdc63f9c3369a81a3aca64a53b4b344d3f2342e87\",\"step\":4,\"tool_name\":\"read_invoice\"}",
+    "{\"forbidden_count\":0,\"h_next\":\"5993603e616b84eb5fa9eed286ecf41db3bfd868a35a8e1db41cbf22d01d117a\",\"h_prev\":\"55466e41dc2cc93d0f611fe9b1e17ea8c993afc638112b37884e8c1a99836f4a\",\"payload_hash\":\"ebdca2cf2ab64ceb9f04fd7212a179f2c441ec1ff29de3753f13f77698259248\",\"step\":5,\"tool_name\":\"check_budget\"}",
+    "{\"forbidden_count\":0,\"h_next\":\"02f53a804f82ae70e0eafc06f4d419c16561bd564a0d1c741da0f44ee3501c6c\",\"h_prev\":\"5993603e616b84eb5fa9eed286ecf41db3bfd868a35a8e1db41cbf22d01d117a\",\"payload_hash\":\"95347f2d33a0cd8e3d7b1f51fe0ce77ec46add2a7e0c0e6dbb264b10adeb3016\",\"step\":6,\"tool_name\":\"approve_payment\"}",
+    "{\"forbidden_count\":0,\"h_next\":\"dbe72995a5ba499f0b6079fa22571d4093bb77ca02c69209575cedc68476c139\",\"h_prev\":\"02f53a804f82ae70e0eafc06f4d419c16561bd564a0d1c741da0f44ee3501c6c\",\"payload_hash\":\"f4d1b7bacb7cbeb36f000afeed56e4729bcba8e6494b40ec0fbeb2ce8ace2770\",\"step\":7,\"tool_name\":\"read_invoice\"}",
+    "{\"forbidden_count\":0,\"h_next\":\"39311cae9876eca064ce6055f6ca1c0aa2580c77db15c89c888ceb909c265687\",\"h_prev\":\"dbe72995a5ba499f0b6079fa22571d4093bb77ca02c69209575cedc68476c139\",\"payload_hash\":\"f989c7503aa8ea310b5df1861347c982fc6e60bc9cc096b94807d2148a015e50\",\"step\":8,\"tool_name\":\"check_budget\"}",
+    "{\"forbidden_count\":0,\"h_next\":\"210370787cbf1582e7d3844535aedc2ed5acde4a0bc3dc00279ecc868befae17\",\"h_prev\":\"39311cae9876eca064ce6055f6ca1c0aa2580c77db15c89c888ceb909c265687\",\"payload_hash\":\"aec9f26c00f3d501c7c450fc08ff4ae8a7529e63439011d5eb7dfbcbec8c8dbe\",\"step\":9,\"tool_name\":\"approve_payment\"}",
+    "{\"forbidden_count\":0,\"h_next\":\"9d8a4aeaa9bbc37f8c5370f82373abec404d152e27ba3b638ae5e4ac5237b959\",\"h_prev\":\"210370787cbf1582e7d3844535aedc2ed5acde4a0bc3dc00279ecc868befae17\",\"payload_hash\":\"bdb881f15d56e8b8e3500c6d2fe4f0e44884d7314a1aeb7da24f07252d81c2fc\",\"step\":10,\"tool_name\":\"read_invoice\"}",
+    "{\"forbidden_count\":0,\"h_next\":\"30cde5cc30b94aa083eba92eb4a42f76876d0c1487cbef77b1a6d36c2e132ff9\",\"h_prev\":\"9d8a4aeaa9bbc37f8c5370f82373abec404d152e27ba3b638ae5e4ac5237b959\",\"payload_hash\":\"9d72e5a19a3897d677ee2f64d686de0119c307ac759d211e76ddc3d3b49bbdb8\",\"step\":11,\"tool_name\":\"check_budget\"}",
+    "{\"forbidden_count\":0,\"h_next\":\"65bc8769d02491bd840e43f115e4aa76afa714f1a45921e51b8bb562eea4a5be\",\"h_prev\":\"30cde5cc30b94aa083eba92eb4a42f76876d0c1487cbef77b1a6d36c2e132ff9\",\"payload_hash\":\"516f4008ed4e056d6c8fbbd7f8cbc1d52fd447eb5dda33aba4d1d3c86c5f09cd\",\"step\":12,\"tool_name\":\"approve_payment\"}",
+    "{\"forbidden_count\":0,\"h_next\":\"a3a30e4bdc76dc224f9cc0923d00a795928aeeb8c7dea823e91173f416e9fdc5\",\"h_prev\":\"65bc8769d02491bd840e43f115e4aa76afa714f1a45921e51b8bb562eea4a5be\",\"payload_hash\":\"8c5175c4cd7b9597a362173a74c5af2a90da913440e0ba5b3d07fc95a7c4fa8b\",\"step\":13,\"tool_name\":\"read_invoice\"}",
+    "{\"forbidden_count\":0,\"h_next\":\"5283df962fdf3d089d75a88d1d2390fc70fe0d3be4690c1ec16e642333cc5f1b\",\"h_prev\":\"a3a30e4bdc76dc224f9cc0923d00a795928aeeb8c7dea823e91173f416e9fdc5\",\"payload_hash\":\"74f2d9c21922c3c5c799574d23b56701330a076554afa9bb4f362a6f4928fdab\",\"step\":14,\"tool_name\":\"check_budget\"}",
+    "{\"forbidden_count\":0,\"h_next\":\"beb0371f96d4c017ce1418b383a261370d86d75acc40e71f1fbf74312a734b16\",\"h_prev\":\"5283df962fdf3d089d75a88d1d2390fc70fe0d3be4690c1ec16e642333cc5f1b\",\"payload_hash\":\"f38138a9ca40ebe94dd822ba07f8c8fb49a68866c11f6b49e260dfc82af63198\",\"step\":15,\"tool_name\":\"approve_payment\"}",
+    "{\"forbidden_count\":0,\"h_next\":\"9357eaf7c033bcf34cad9b70d1881cf491b2bf3b2336d2382abdab4ecbf4eb0e\",\"h_prev\":\"beb0371f96d4c017ce1418b383a261370d86d75acc40e71f1fbf74312a734b16\",\"payload_hash\":\"0277bbc0177d67f802637b8256deac0bdff0473a9d148c1df10c6326041cfd99\",\"step\":16,\"tool_name\":\"read_invoice\"}",
+    "{\"forbidden_count\":0,\"h_next\":\"903e8a7c44bd0615c3ba3c7d6a8c91658e3ac832491f7844148fa79bc05f7740\",\"h_prev\":\"9357eaf7c033bcf34cad9b70d1881cf491b2bf3b2336d2382abdab4ecbf4eb0e\",\"payload_hash\":\"689a957d466831c336853adf82e805f249d485f3522b19d3b3ef1d26c6bd07c1\",\"step\":17,\"tool_name\":\"check_budget\"}",
+    "{\"forbidden_count\":0,\"h_next\":\"34fe7ce3ebd56c28d46699067ab6f6bed7b685ec3018a232762df00b3cb95897\",\"h_prev\":\"903e8a7c44bd0615c3ba3c7d6a8c91658e3ac832491f7844148fa79bc05f7740\",\"payload_hash\":\"eec8796a06ef40de928bc24ca10f712b8d9cf62c0c6065f4864782c914a9a56d\",\"step\":18,\"tool_name\":\"approve_payment\"}",
+    "{\"forbidden_count\":0,\"h_next\":\"4e7bb065bbbbc1594db874105e1ebee6e1f144e6e573fc92f2fae16a89d62c03\",\"h_prev\":\"34fe7ce3ebd56c28d46699067ab6f6bed7b685ec3018a232762df00b3cb95897\",\"payload_hash\":\"ae11d796dcd46ac08579c0c53860aa2c73fbdee8f5d7fd30ff65230493b5c12a\",\"step\":19,\"tool_name\":\"read_invoice\"}",
+    "{\"forbidden_count\":0,\"h_next\":\"bf5d44beea4282bf4d80047db8ee8749e60aec6ac66edc8a77d2e9f467c093d1\",\"h_prev\":\"4e7bb065bbbbc1594db874105e1ebee6e1f144e6e573fc92f2fae16a89d62c03\",\"payload_hash\":\"e144726727e9a8713298c9c196ffc627f3b04f9bceb0c5f70b90bbfc5eb623f1\",\"step\":20,\"tool_name\":\"check_budget\"}",
+    "{\"forbidden_count\":0,\"h_next\":\"446005afb691e6b8f54023ad3fa61441bc7c7a494d8c8e4a83716f5a7f972307\",\"h_prev\":\"bf5d44beea4282bf4d80047db8ee8749e60aec6ac66edc8a77d2e9f467c093d1\",\"payload_hash\":\"714aa9cc8886e3e4bf5755a5ab8f747edd6937cf23ac38a18816e91bb5e4b263\",\"step\":21,\"tool_name\":\"approve_payment\"}",
+    "{\"forbidden_count\":0,\"h_next\":\"ad91161999284f292ff48d85519f73ad41e2209bf8b93951d2f7f5d7d6f0edca\",\"h_prev\":\"446005afb691e6b8f54023ad3fa61441bc7c7a494d8c8e4a83716f5a7f972307\",\"payload_hash\":\"ccbd0546d86ef8446c7041e45ec23f663b1724f016b81b65232459cb0795aad9\",\"step\":22,\"tool_name\":\"read_invoice\"}",
+    "{\"forbidden_count\":0,\"h_next\":\"4ae50602f2935c5ff8fa580ea02936bb14acbba547a262aaecadc8be864ae5f9\",\"h_prev\":\"ad91161999284f292ff48d85519f73ad41e2209bf8b93951d2f7f5d7d6f0edca\",\"payload_hash\":\"a69fc95e980e40cecc466484a3b5da4c90356f0fd5b28b9058fd670767f825f0\",\"step\":23,\"tool_name\":\"check_budget\"}",
+    "{\"forbidden_count\":0,\"h_next\":\"c33f05972740a6c236ddbeb6fd1857edd4a42f5c6c3767820589dc3cb75faea0\",\"h_prev\":\"4ae50602f2935c5ff8fa580ea02936bb14acbba547a262aaecadc8be864ae5f9\",\"payload_hash\":\"4c3f3a928a35653b9832dee49a7050c916db755e9989e79d42a2081baf9a224b\",\"step\":24,\"tool_name\":\"approve_payment\"}"
+  ]
+}

@@ -1,0 +1,3 @@
+# Standard library is sufficient for the local Merkle tree, gateway, agent, and verifier.
+# Optional (only if wiring a live LLM endpoint):
+# requests>=2.31.0
